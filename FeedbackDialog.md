@@ -1,4 +1,5 @@
-The dialog for the user to provide Feedback.
+The dialog for the user to provide Feedback. It details the conversation flow for when the bot is asking for feedback from the user.
+
 # Prompts
 | Prompt Type | Name |
 |---------------|---------------|
