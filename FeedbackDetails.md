@@ -1,0 +1,1 @@
+A class that stores the details provided by the FeedbackDialog.
