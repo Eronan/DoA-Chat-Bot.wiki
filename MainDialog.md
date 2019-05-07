@@ -1,4 +1,4 @@
-The MainDialog Class is the main conversation launched by the bot when it starts. It is also used to call LUIS to gather user intents.
+The MainDialog Class is the main conversation launched by the bot when it starts. It is used to call LUIS to gather user intents and output a response using switch case statements.
 
 ## ActStepAsync
 ```
@@ -207,4 +207,4 @@ private async Task<DialogTurnResult> ActStepAsync(WaterfallStepContext stepConte
             return await stepContext.BeginDialogAsync(nameof(FeedbackDialog), new FeedbackDetails(), cancellationToken);
         }
 ```
-LUIS sends the predicted intent and a switch case is used to determine what should be outputted to the user.
+LUIS sends the predicted intent to IntentNames and switch case statements are used to determine what is outputted to the user.
